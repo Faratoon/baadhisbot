@@ -155,9 +155,12 @@ const WEB_TEXT = "🌐 Websaytyada\n\nQoraalo iyo fiidiyowyo cusub:";
 
 const DOWNLOAD_URL = "https://t.me/somalibooks/4869";
 
+const CONTACT_URL = "https://t.me/Mfaratoon";
+
 function helpMenu() {
   return Markup.inlineKeyboard([
     [Markup.button.url("📥 Sida buug loo dajiyo", DOWNLOAD_URL)],
+    [Markup.button.url("💬 Caawimo — @Mfaratoon", CONTACT_URL)],
     [Markup.button.callback("⬅️ Dib", "m")]
   ]);
 }
@@ -170,7 +173,9 @@ const HELP_TEXT =
   "🔎 Baadh — qor magaca buugga\n" +
   "🔗 Links / 🌐 Web — channel iyo websayt\n\n" +
   "Amarro: /bilow /menu /buugaag /baadh /dhegeysobuug /links /dajin /caawin\n\n" +
-  "Su'aal: @Farsamada";
+  "💬 Caawimo & xidhiidh\n" +
+  "Wixii ku adkaada, caawimo u baahan tahay, ama aad rabto inaad repo-gan deploy-gareyso — la xidhiidh @Mfaratoon:\n" +
+  "👉 https://t.me/Mfaratoon";
 
 function welcomeText() {
   return (
@@ -184,6 +189,7 @@ function welcomeText() {
     "📥 Sida buug loo dajiyo\n" +
     "🔗 Channel-yada Telegram\n\n" +
     "Taabo badhanka hoose, ama qor:\n" +
+    "💬 Caawimo: @Mfaratoon\n" +
     "/bilow · /buugaag · /baadh · /caawin"
   );
 }

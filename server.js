@@ -38,7 +38,8 @@ const LINKS = {
     ["TUSMOBOOK", "https://t.me/TUSMOBOOK"],
     ["English 1", "https://t.me/Somalienglish1"],
     ["Carabi", "https://t.me/Somaliarabic"],
-    ["📥 How to download", "https://t.me/somalibooks/4869"]
+    ["📥 How to download", "https://t.me/somalibooks/4869"],
+    ["💬 Caawimo — @Mfaratoon", "https://t.me/Mfaratoon"]
   ],
   web: [
     ["Somali Library (Substack)", "https://somalilibrary.substack.com"],
