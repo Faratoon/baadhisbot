@@ -1242,5 +1242,437 @@
     "category": "suugaan",
     "type": "pdf",
     "source": "somalibooks"
+  },
+  {
+    "id": "b_dn1",
+    "title": "Tafsiirka Qur'aanka Kariimka",
+    "link": "https://t.me/somalibooks/7411",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn2",
+    "title": "Taxanaha Tariikhda Islaamka",
+    "link": "https://t.me/somalibooks/7267",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn3",
+    "title": "Boqortooyadii Reer Saba",
+    "link": "https://t.me/somalibooks/7153",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn4",
+    "title": "Geesiyaal Taariikhda Galey",
+    "link": "https://t.me/somalibooks/7346",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn5",
+    "title": "Buuga Sakaatul Fidriga Iida",
+    "link": "https://t.me/somalibooks/7090",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn6",
+    "title": "Arkaanta Iimaanka",
+    "link": "https://t.me/somalibooks/7069",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn7",
+    "title": "So-Xisnul Muslim",
+    "link": "https://t.me/somalibooks/7067",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn8",
+    "title": "Sirta iyo Axkaamta Soomka",
+    "link": "https://t.me/somalibooks/7060",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn9",
+    "title": "Sidee Salaada Loogu Khushuucaa",
+    "link": "https://t.me/somalibooks/7057",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn10",
+    "title": "Ilxaadka Cusub iyo Soomaalida",
+    "link": "https://t.me/somalibooks/7052",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn11",
+    "title": "Maxaad Ka Taqaan Suufiyada",
+    "link": "https://t.me/somalibooks/7050",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn12",
+    "title": "Taariikhda Risaalada",
+    "link": "https://t.me/somalibooks/7044",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn13",
+    "title": "Ducooyinkii La Aqbalay",
+    "link": "https://t.me/somalibooks/7039",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn14",
+    "title": "Settings of Ramadan",
+    "link": "https://t.me/somalibooks/7037",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn15",
+    "title": "Qorshaha Ramadaan",
+    "link": "https://t.me/somalibooks/7033",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn16",
+    "title": "Salaad Baa I Dhaaftay",
+    "link": "https://t.me/somalibooks/6897",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn17",
+    "title": "Baro Af-Carabiga Heer 1aad",
+    "link": "https://t.me/somalibooks/7028",
+    "category": "afcarabi",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn18",
+    "title": "Ramadan Yaad Noqon",
+    "link": "https://t.me/somalibooks/7026",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn19",
+    "title": "Sakada",
+    "link": "https://t.me/somalibooks/7024",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn20",
+    "title": "In Kabadan 1000 Suno",
+    "link": "https://t.me/somalibooks/7073",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn21",
+    "title": "Caqiidada Fudud",
+    "link": "https://t.me/somalibooks/6982",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn22",
+    "title": "Dhanbaalada Qur'aanka",
+    "link": "https://t.me/somalibooks/6886",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn23",
+    "title": "Jidkii Jannada",
+    "link": "https://t.me/somalibooks/6862",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn24",
+    "title": "Baro Af-Carabiga",
+    "link": "https://t.me/somalibooks/6793",
+    "category": "afcarabi",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn25",
+    "title": "Fududeeyaha Luqada Carabiga",
+    "link": "https://t.me/somalibooks/6733",
+    "category": "afcarabi",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn26",
+    "title": "Kitaabka Iimaanka",
+    "link": "https://t.me/somalibooks/6699",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn27",
+    "title": "Riyooyinkii Dahsoonaa",
+    "link": "https://t.me/somalibooks/6671",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn28",
+    "title": "Buuga Ribada",
+    "link": "https://t.me/somalibooks/6642",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn29",
+    "title": "Ramadaan Fursad Dahabi",
+    "link": "https://t.me/somalibooks/6635",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn30",
+    "title": "Islaamka iyo Cilmaaniyada",
+    "link": "https://t.me/somalibooks/6630",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn31",
+    "title": "Xifdinta Qur'aanka",
+    "link": "https://t.me/somalibooks/6580",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn32",
+    "title": "Da'yarta iyo Diinta",
+    "link": "https://t.me/somalibooks/6740",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn33",
+    "title": "Dooda Suni iyo Shiicada",
+    "link": "https://t.me/somalibooks/6474",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn34",
+    "title": "Maxaad Ka Taqaan Shiicada",
+    "link": "https://t.me/somalibooks/6459",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn35",
+    "title": "Musxaf Qur'aanka Kariimka",
+    "link": "https://t.me/somalibooks/6626",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn36",
+    "title": "Manhajka Qur'aanka",
+    "link": "https://t.me/somalibooks/6456",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn37",
+    "title": "Kobocii Islaamiyiinta",
+    "link": "https://t.me/somalibooks/6307",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn38",
+    "title": "Taariikhda Wahaabiyada",
+    "link": "https://t.me/somalibooks/6303",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn39",
+    "title": "Qawaacida Afarta",
+    "link": "https://t.me/somalibooks/6275",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn40",
+    "title": "Qadarta Alle",
+    "link": "https://t.me/somalibooks/6268",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn41",
+    "title": "Saxiix Al-Bukhaari",
+    "link": "https://t.me/somalibooks/6230",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn42",
+    "title": "Daawada Murugada",
+    "link": "https://t.me/somalibooks/6141",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn43",
+    "title": "10 Cisho ee Dul Xijjah",
+    "link": "https://t.me/somalibooks/6052",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn44",
+    "title": "Ma Soomaa Ba'ay",
+    "link": "https://t.me/somalibooks/5884",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn45",
+    "title": "Axkaamta Jinniga",
+    "link": "https://t.me/somalibooks/5721",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn46",
+    "title": "Affartan Axaadiis",
+    "link": "https://t.me/somalibooks/5631",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn47",
+    "title": "Mowliidka Nabiga",
+    "link": "https://t.me/somalibooks/5526",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn48",
+    "title": "Xaqa Alle Ku Leeyahay Adoomada",
+    "link": "https://t.me/somalibooks/5419",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn49",
+    "title": "Isqarxinta Alshabaab",
+    "link": "https://t.me/somalibooks/5471",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn50",
+    "title": "Maxaa Naloo Cadaabayaa",
+    "link": "https://t.me/somalibooks/5240",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn51",
+    "title": "Taariikhda Malcolm X",
+    "link": "https://t.me/somalibooks/5216",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn52",
+    "title": "History of Islamic Economic",
+    "link": "https://t.me/somalibooks/5175",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn53",
+    "title": "Taariikhdii Cumar Alfaaruuq",
+    "link": "https://t.me/somalibooks/5164",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_dn54",
+    "title": "Siirada Nabigeena Muxammad SCW",
+    "link": "https://t.me/somalibooks/5162",
+    "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
   }
 ]
