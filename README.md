@@ -21,7 +21,7 @@
 
 Mid keliya oo buugaagta Soomaaliyeed lagu baadho: **web app** casri ah (search + qaybo + admin panel) iyo **Telegram bot** isla xogtaas akhriya.
 
-- **88 buug** oo 12 qaybood ah — PDF, audio, video iyo collections
+- **125 buug** oo 12 qaybood ah — PDF, audio, video iyo collections
 - **Baadhis degdeg ah** — magac, qayb ama link
 - **Admin panel** — ku dar / tirtir / import JSON (token leh marka la deploy-gareeyo)
 - **Bot** — menu is hoos taga, `⬅️ Dib` walba, 8 buug/bog
@@ -32,12 +32,14 @@ Mid keliya oo buugaagta Soomaaliyeed lagu baadho: **web app** casri ah (search +
 
 | Qayb | Buug | Qayb | Buug |
 |---|---:|---|---:|
-| Dhiirigalin | 28 | Luuqada | 25 |
-| Jacayl | 24 | Akhris | 3 |
-| Top 20 | 2 | Qisooyin | 1 |
+| Qisooyin | 38 | Dhiirigalin | 28 |
+| Luuqada | 25 | Jacayl | 24 |
+| Akhris | 3 | Top 20 | 2 |
 | Suugaanta | 1 | Diin | 1 |
 | AfCarabi | 1 | Ganacsiga | 1 |
 | Caafimaadka | 1 | Fanka / Taariikh / Dhaqan | — |
+
+**Wadarta: 125 buug**
 
 ---
 
@@ -140,7 +142,7 @@ ama `render.yaml` (Render, free): `ADMIN_TOKEN` si otomaatig ah ayaa loo abuuraa
 baadhisbot/
 ├── server.js            # Express: API + bog + admin
 ├── telegram-bot.js      # Telegraf bot (menu, search, pagination)
-├── books-data.json      # xogta buugaagta (88)
+├── books-data.json      # xogta buugaagta (125)
 ├── links-template.json  # qaabka import-ka
 ├── public/
 │   ├── index.html       # bogga (neon theme, data-driven)
