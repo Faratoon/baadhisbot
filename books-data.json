@@ -1946,5 +1946,77 @@
     "category": "ganacsi",
     "type": "pdf",
     "source": "somalibooks"
+  },
+  {
+    "id": "b_cf1",
+    "title": "XALKA BIYO BAXA DAGDAGA",
+    "link": "https://t.me/somalibooks/6811",
+    "category": "caafimaad",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_cf2",
+    "title": "WARWARKA",
+    "link": "https://t.me/somalibooks/6439",
+    "category": "caafimaad",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_cf3",
+    "title": "FURAHA CAAFIMAADKA",
+    "link": "https://t.me/somalibooks/6324",
+    "category": "caafimaad",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_cf4",
+    "title": "SAMBABO CAAFIMAAD QABA",
+    "link": "https://t.me/somalibooks/6078",
+    "category": "caafimaad",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_cf5",
+    "title": "RAMADAANKA CAAFIMAADKA",
+    "link": "https://t.me/somalibooks/5854",
+    "category": "caafimaad",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_cf6",
+    "title": "UMULISO MEDWIFERY",
+    "link": "https://t.me/somalibooks/4899",
+    "category": "caafimaad",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_cf7",
+    "title": "TUSAHA CAAWINTA CORONA",
+    "link": "https://t.me/somalibooks/4706",
+    "category": "caafimaad",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_cf8",
+    "title": "BUUGTA UGU FICAN",
+    "link": "https://t.me/somalibooks/6720",
+    "category": "akhris",
+    "type": "collection",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_cf9",
+    "title": "FAHRUSKA GUUD",
+    "link": "https://t.me/somalibooks/3637",
+    "category": "akhris",
+    "type": "collection",
+    "source": "somalibooks"
   }
 ]
