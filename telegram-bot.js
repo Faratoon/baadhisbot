@@ -169,7 +169,7 @@ const HELP_TEXT =
   "🎧 Audio — channel-yada dhegeysiga\n" +
   "🔎 Baadh — qor magaca buugga\n" +
   "🔗 Links / 🌐 Web — channel iyo websayt\n\n" +
-  "Amarro: /start /menu /buugaagta /audiobooks /baadh /links /help\n\n" +
+  "Amarro: /bilow /menu /buugaag /baadh /dhegeysobuug /links /dajin /caawin\n\n" +
   "Su'aal: @Farsamada";
 
 const WELCOME =
@@ -193,22 +193,38 @@ async function show(ctx, text, keyboard) {
 }
 
 function attach(b) {
-  b.start((ctx) => show(ctx, WELCOME, mainMenu()));
-  b.command("menu", (ctx) => show(ctx, WELCOME, mainMenu()));
-  b.command("buugaagta", (ctx) => show(ctx, "📚 Dooro qaybta:", catsMenu()));
-  b.command("audiobooks", (ctx) => show(ctx, AUDIO_TEXT, audioMenu()));
-  b.command("links", (ctx) => show(ctx, LINKS_TEXT, linksMenu()));
-  b.command("help", (ctx) => show(ctx, HELP_TEXT, helpMenu()));
-  b.command("baadh", (ctx) => ctx.reply("🔎 Qor magaca buugga (ugu yaraan 2 xaraf):\nTusaale: Bilowga"));
-  b.command("cancel", (ctx) => show(ctx, WELCOME, mainMenu()));
-  b.command("download", (ctx) =>
-    ctx.reply("📥 Sida buug loo dajiyo", {
+  const downloadScreen = (ctx) =>
+    ctx.reply("📥 Sida buug loo dajiyo\n\nTaabo badhanka hoose, kadib raac tilmaamaha:", {
       reply_markup: Markup.inlineKeyboard([
         [Markup.button.url("📥 How to download", DOWNLOAD_URL)],
         [Markup.button.callback("⬅️ Dib", "m")]
       ])
-    })
-  );
+    });
+  const welcome = (ctx) => show(ctx, WELCOME, mainMenu());
+  const cats = (ctx) => show(ctx, "📚 Dooro qaybta:", catsMenu());
+  const audio = (ctx) => show(ctx, AUDIO_TEXT, audioMenu());
+  const linksScreen = (ctx) => show(ctx, LINKS_TEXT, linksMenu());
+  const helpScreen = (ctx) => show(ctx, HELP_TEXT, helpMenu());
+  const searchPrompt = (ctx) => ctx.reply("🔎 Qor magaca buugga (ugu yaraan 2 xaraf):\nTusaale: Bilowga");
+
+  const COMMANDS = {
+    bilow: welcome,
+    start: welcome,
+    menu: welcome,
+    jooji: welcome,
+    cancel: welcome,
+    buugaag: cats,
+    buugaagta: cats,
+    baadh: searchPrompt,
+    dhegeysobuug: audio,
+    audiobooks: audio,
+    links: linksScreen,
+    dajin: downloadScreen,
+    download: downloadScreen,
+    caawin: helpScreen,
+    help: helpScreen
+  };
+  Object.keys(COMMANDS).forEach((cmd) => b.command(cmd, COMMANDS[cmd]));
 
   b.action("m", (ctx) => show(ctx, WELCOME, mainMenu()));
   b.action("cat", (ctx) => show(ctx, "📚 Dooro qaybta:", catsMenu()));
