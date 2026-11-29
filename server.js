@@ -37,7 +37,8 @@ const LINKS = {
     ["Library Guud", "https://t.me/Somalilibrary"],
     ["TUSMOBOOK", "https://t.me/TUSMOBOOK"],
     ["English 1", "https://t.me/Somalienglish1"],
-    ["Carabi", "https://t.me/Somaliarabic"]
+    ["Carabi", "https://t.me/Somaliarabic"],
+    ["📥 How to download", "https://t.me/somalibooks/4869"]
   ],
   web: [
     ["Somali Library (Substack)", "https://somalilibrary.substack.com"],

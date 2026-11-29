@@ -79,7 +79,8 @@ function mainMenu() {
   return Markup.inlineKeyboard([
     [Markup.button.callback("📚 Buugaagta", "cat"), Markup.button.callback("🎧 Audio", "a")],
     [Markup.button.callback("🔎 Baadh", "s"), Markup.button.callback("🔗 Links", "l")],
-    [Markup.button.callback("🌐 Web", "w"), Markup.button.callback("ℹ️ Caawin", "h")]
+    [Markup.button.callback("🌐 Web", "w"), Markup.button.callback("ℹ️ Caawin", "h")],
+    [Markup.button.url("📥 Sida buug loo dajiyo", DOWNLOAD_URL)]
   ]);
 }
 
@@ -152,12 +153,18 @@ function webMenu() {
 
 const WEB_TEXT = "🌐 Websaytyada\n\nQoraalo iyo fiidiyowyo cusub:";
 
+const DOWNLOAD_URL = "https://t.me/somalibooks/4869";
+
 function helpMenu() {
-  return Markup.inlineKeyboard([[Markup.button.callback("⬅️ Dib", "m")]]);
+  return Markup.inlineKeyboard([
+    [Markup.button.url("📥 Sida buug loo dajiyo", DOWNLOAD_URL)],
+    [Markup.button.callback("⬅️ Dib", "m")]
+  ]);
 }
 
 const HELP_TEXT =
   "ℹ️ Caawin\n\n" +
+  "📥 Sida buug loo dajiyo: taabo badhanka hoose.\n\n" +
   "📚 Buugaagta — dooro qayb, kadib buug\n" +
   "🎧 Audio — channel-yada dhegeysiga\n" +
   "🔎 Baadh — qor magaca buugga\n" +
@@ -193,6 +200,15 @@ function attach(b) {
   b.command("links", (ctx) => show(ctx, LINKS_TEXT, linksMenu()));
   b.command("help", (ctx) => show(ctx, HELP_TEXT, helpMenu()));
   b.command("baadh", (ctx) => ctx.reply("🔎 Qor magaca buugga (ugu yaraan 2 xaraf):\nTusaale: Bilowga"));
+  b.command("cancel", (ctx) => show(ctx, WELCOME, mainMenu()));
+  b.command("download", (ctx) =>
+    ctx.reply("📥 Sida buug loo dajiyo", {
+      reply_markup: Markup.inlineKeyboard([
+        [Markup.button.url("📥 How to download", DOWNLOAD_URL)],
+        [Markup.button.callback("⬅️ Dib", "m")]
+      ])
+    })
+  );
 
   b.action("m", (ctx) => show(ctx, WELCOME, mainMenu()));
   b.action("cat", (ctx) => show(ctx, "📚 Dooro qaybta:", catsMenu()));
