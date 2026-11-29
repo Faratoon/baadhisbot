@@ -172,10 +172,21 @@ const HELP_TEXT =
   "Amarro: /bilow /menu /buugaag /baadh /dhegeysobuug /links /dajin /caawin\n\n" +
   "Su'aal: @Farsamada";
 
-const WELCOME =
-  "👋 Ku soo dhawoow @baadhisbuugbot!\n\n" +
-  "Buugaagta Soomaaliyeed — PDF, audio iyo links.\n" +
-  "Dooro hoose:";
+function welcomeText() {
+  return (
+    "👋 Ku soo dhawoow @baadhisbuugbot!\n\n" +
+    "📚 " + ALL.length + " buug Soomaaliyeed · " + catsWithBooks().length + " qaybood\n" +
+    "PDF · audio · collections · links\n\n" +
+    "Waxaad halkan ka heli kartaa:\n" +
+    "📖 Buugaagta qayb kasta (Dhiirigalin, Jacayl, Qisooyin, Luuqada, Suugaanta, Diin, AfCarabi, Ganacsiga, Caafimaadka, Top…)\n" +
+    "🎧 Audio channels\n" +
+    "🔎 Baadhis — magac, qayb ama link\n" +
+    "📥 Sida buug loo dajiyo\n" +
+    "🔗 Channel-yada Telegram\n\n" +
+    "Taabo badhanka hoose, ama qor:\n" +
+    "/bilow · /buugaag · /baadh · /caawin"
+  );
+}
 
 // ---------- helpers ----------
 async function show(ctx, text, keyboard) {
@@ -200,7 +211,7 @@ function attach(b) {
         [Markup.button.callback("⬅️ Dib", "m")]
       ])
     });
-  const welcome = (ctx) => show(ctx, WELCOME, mainMenu());
+  const welcome = (ctx) => show(ctx, welcomeText(), mainMenu());
   const cats = (ctx) => show(ctx, "📚 Dooro qaybta:", catsMenu());
   const audio = (ctx) => show(ctx, AUDIO_TEXT, audioMenu());
   const linksScreen = (ctx) => show(ctx, LINKS_TEXT, linksMenu());
@@ -226,7 +237,7 @@ function attach(b) {
   };
   Object.keys(COMMANDS).forEach((cmd) => b.command(cmd, COMMANDS[cmd]));
 
-  b.action("m", (ctx) => show(ctx, WELCOME, mainMenu()));
+  b.action("m", (ctx) => show(ctx, welcomeText(), mainMenu()));
   b.action("cat", (ctx) => show(ctx, "📚 Dooro qaybta:", catsMenu()));
   b.action("a", (ctx) => show(ctx, AUDIO_TEXT, audioMenu()));
   b.action("l", (ctx) => show(ctx, LINKS_TEXT, linksMenu()));
@@ -314,4 +325,4 @@ if (require.main === module) {
   launch(bot);
 }
 
-module.exports = { mainMenu, catsMenu, listMenu, listText, audioMenu, linksMenu, webMenu, helpMenu, search, CATS, byCat, catsWithBooks };
+module.exports = { welcomeText, mainMenu, catsMenu, listMenu, listText, audioMenu, linksMenu, webMenu, helpMenu, search, CATS, byCat, catsWithBooks };
