@@ -517,9 +517,9 @@
   },
   {
     "id": "b_lq5",
-    "title": "Buug Luuqada 5",
+    "title": "المخ السعيد",
     "link": "https://t.me/somalibooks/6669",
-    "category": "luuqad",
+    "category": "afcarabi",
     "type": "pdf",
     "source": "somalibooks"
   },
@@ -1672,6 +1672,126 @@
     "title": "Siirada Nabigeena Muxammad SCW",
     "link": "https://t.me/somalibooks/5162",
     "category": "diin",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_ar1",
+    "title": "كتاب روضة المحبين ونزهة المشتاقين ",
+    "link": "https://t.me/somalibooks/7536",
+    "category": "afcarabi",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_ar2",
+    "title": "التحبير والتلوين",
+    "link": "https://t.me/somalibooks/7526",
+    "category": "afcarabi",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_ar3",
+    "title": "قصة نجاح",
+    "link": "https://t.me/somalibooks/7202",
+    "category": "afcarabi",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_ar4",
+    "title": "شرح كتاب اهل الغرأن",
+    "link": "https://t.me/somalibooks/7184",
+    "category": "afcarabi",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_ar5",
+    "title": "مجال عشر ذي الحجة",
+    "link": "https://t.me/somalibooks/7148",
+    "category": "afcarabi",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_ar6",
+    "title": "من انفسكم",
+    "link": "https://t.me/somalibooks/6828",
+    "category": "afcarabi",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_ar7",
+    "title": "معلمي محمد صلى الله عليه وسلم",
+    "link": "https://t.me/somalibooks/6723",
+    "category": "afcarabi",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_ar9",
+    "title": "الصباح المعجزة",
+    "link": "https://t.me/somalibooks/6482",
+    "category": "afcarabi",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_ar10",
+    "title": "حسن الظن بالله",
+    "link": "https://t.me/somalibooks/6359",
+    "category": "afcarabi",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_ar11",
+    "title": "الأعظم كريم الشاذلي",
+    "link": "https://t.me/somalibooks/5987",
+    "category": "afcarabi",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_ar12",
+    "title": "تاريخ المفرب واشكالية",
+    "link": "https://t.me/somalibooks/5227",
+    "category": "afcarabi",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_ar13",
+    "title": "درأسات في تاريخ الأندلوس",
+    "link": "https://t.me/somalibooks/5211",
+    "category": "afcarabi",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_ar14",
+    "title": "مشكلة القرن الافريقي",
+    "link": "https://t.me/somalibooks/5970",
+    "category": "afcarabi",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_ar15",
+    "title": "منتخب من كتاب ازواج النبي صلى الله عليه وسلم",
+    "link": "https://t.me/somalibooks/5189",
+    "category": "afcarabi",
+    "type": "pdf",
+    "source": "somalibooks"
+  },
+  {
+    "id": "b_ar16",
+    "title": "الصومال عروبتها وحضارتها",
+    "link": "https://t.me/somalibooks/5014",
+    "category": "afcarabi",
     "type": "pdf",
     "source": "somalibooks"
   }
