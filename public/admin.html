@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baadhis Buug — Admin</title>
+<style>
+  :root{--bg:#f6f4ee;--card:#fff;--ink:#16241f;--muted:#61706a;--line:#e3ded1;--brand:#0f3d33;--accent:#f2b53c;--bad:#a83a2a;--ok:#1b6b4a}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,sans-serif}
+  header{background:var(--brand);color:#fff;padding:1.2rem}
+  header a{color:#f7e6b8}
+  .wrap{max-width:1000px;margin:0 auto;padding:1.2rem}
+  h1{margin:0;font-size:1.3rem}
+  h2{font-size:1rem;margin:1.6rem 0 .6rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem}
+  input,select,textarea{font:inherit;padding:.55rem .7rem;border:1px solid var(--line);border-radius:10px;background:#fff;width:100%}
+  textarea{min-height:120px;font-family:ui-monospace,Consolas,monospace;font-size:.85rem}
+  .row{display:grid;gap:.6rem;grid-template-columns:2fr 3fr 1fr 1fr;align-items:end}
+  @media(max-width:720px){.row{grid-template-columns:1fr}}
+  label{display:block;font-size:.8rem;color:var(--muted);margin-bottom:.2rem}
+  button{font:inherit;font-weight:700;padding:.55rem .95rem;border-radius:10px;border:1px solid var(--brand);background:var(--brand);color:#fff;cursor:pointer}
+  button.ghost{background:#fff;color:var(--brand)}
+  button.del{background:#fff;color:var(--bad);border-color:#e4c7c1}
+  .msg{margin:.7rem 0 0;font-size:.9rem;min-height:1.2rem}
+  .msg.err{color:var(--bad)} .msg.ok{color:var(--ok)}
+  table{width:100%;border-collapse:collapse;font-size:.9rem}
+  th,td{text-align:left;padding:.45rem .4rem;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--muted);font-weight:600;font-size:.78rem;text-transform:uppercase}
+  .count{color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<header><div class="wrap" style="display:flex;justify-content:space-between;gap:1rem;align-items:center">
+  <h1>⚙️ Admin — Baadhis Buug</h1>
+  <a href="/">← Bogga</a>
+</div></header>
+
+<div class="wrap">
+  <div class="card">
+    <div class="row">
+      <div>
+        <label for="token">Admin token (haddii server-ku u baahan yahay)</label>
+        <input id="token" type="password" placeholder="ADMIN_TOKEN" autocomplete="off">
+      </div>
+      <div style="display:flex;gap:.5rem;align-items:end">
+        <button id="saveToken" class="ghost">Keydi token</button>
+        <span class="count" id="total"></span>
+      </div>
+    </div>
+    <p class="msg" id="tokenMsg"></p>
+  </div>
+
+  <h2>Ku dar buug</h2>
+  <div class="card">
+    <div class="row">
+      <div><label for="title">Magaca</label><input id="title" placeholder="Bilowga Nolosha"></div>
+      <div><label for="link">Link</label><input id="link" placeholder="https://t.me/somalibooks/6485"></div>
+      <div><label for="category">Qayb</label><select id="category"></select></div>
+      <div><label for="type">Nooc</label>
+        <select id="type"><option>pdf</option><option>audio</option><option>video</option><option>collection</option><option>guide</option></select>
+      </div>
+    </div>
+    <div style="margin-top:.7rem"><button id="add">Ku dar</button></div>
+    <p class="msg" id="addMsg"></p>
+  </div>
+
+  <h2>Import badan (JSON)</h2>
+  <div class="card">
+    <label for="bulk">Liis ama { "books": [...] } — links-ka horey u jiray waa la boodaa</label>
+    <textarea id="bulk" placeholder='[{"title":"Buug","link":"https://t.me/...","category":"jeceyl","type":"pdf"}]'></textarea>
+    <div style="margin-top:.7rem"><button id="import">Import</button></div>
+    <p class="msg" id="importMsg"></p>
+  </div>
+
+  <h2>Buugaagta <span class="count" id="listCount"></span></h2>
+  <div class="card">
+    <input id="filter" type="search" placeholder="Baadhi liiska…" style="margin-bottom:.6rem">
+    <table>
+      <thead><tr><th>Magac</th><th>Qayb</th><th>Nooc</th><th></th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+let cats = [];
+let books = [];
+
+const token = () => sessionStorage.getItem("adminToken") || "";
+
+function msg(id, text, ok) {
+  const el = $(id);
+  el.textContent = text;
+  el.className = "msg " + (ok ? "ok" : "err");
+}
+
+async function api(path, options) {
+  const opts = options || {};
+  const headers = Object.assign({ "Content-Type": "application/json" }, opts.headers || {});
+  if (token()) headers["x-admin-token"] = token();
+  const res = await fetch(path, Object.assign({}, opts, { headers }));
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.error || "HTTP " + res.status);
+  return data;
+}
+
+function renderRows() {
+  const q = $("filter").value.toLowerCase().trim();
+  const list = q
+    ? books.filter((b) => (b.title + " " + b.link + " " + (b.category || "")).toLowerCase().includes(q))
+    : books;
+  $("listCount").textContent = "(" + list.length + "/" + books.length + ")";
+  $("rows").innerHTML = list.map((b) => `
+    <tr>
+      <td><a href="${esc(b.link)}" target="_blank" rel="noopener">${esc(b.title)}</a></td>
+      <td>${esc(b.category || "")}</td>
+      <td>${esc(b.type || "")}</td>
+      <td><button class="del" data-del="${esc(b.id)}">Tirtir</button></td>
+    </tr>`).join("") || '<tr><td colspan="4" class="count">Ma jiro</td></tr>';
+  $("rows").querySelectorAll("[data-del]").forEach((btn) => {
+    btn.onclick = async () => {
+      if (!confirm("Tirtir?")) return;
+      try {
+        await api("/api/books/" + encodeURIComponent(btn.dataset.del), { method: "DELETE" });
+        await refresh();
+        msg("importMsg", "Waa la tirtiray", true);
+      } catch (e) { msg("importMsg", e.message); }
+    };
+  });
+}
+
+async function refresh() {
+  const [catData, bookData] = await Promise.all([api("/api/categories"), api("/api/books")]);
+  cats = catData.categories || [];
+  books = bookData.books || [];
+  $("total").textContent = catData.total + " buug";
+  $("category").innerHTML = cats.map((c) => `<option value="${esc(c.id)}">${esc(c.label)} (${c.count})</option>`).join("");
+  renderRows();
+}
+
+$("saveToken").onclick = () => {
+  sessionStorage.setItem("adminToken", $("token").value.trim());
+  msg("tokenMsg", "Token la keydiyay (session-ka kaliya)", true);
+};
+
+$("add").onclick = async () => {
+  const body = { title: $("title").value, link: $("link").value, category: $("category").value, type: $("type").value };
+  try {
+    const data = await api("/api/books", { method: "POST", body: JSON.stringify(body) });
+    msg("addMsg", "La daray: " + data.book.title + " (total " + data.total + ")", true);
+    $("title").value = ""; $("link").value = "";
+    await refresh();
+  } catch (e) { msg("addMsg", e.message); }
+};
+
+$("import").onclick = async () => {
+  let parsed;
+  try { parsed = JSON.parse($("bulk").value); } catch (e) { return msg("importMsg", "JSON qaldan: " + e.message); }
+  try {
+    const data = await api("/api/import", { method: "POST", body: JSON.stringify(parsed) });
+    msg("importMsg", "La daray " + data.added + " · la booday " + data.skipped + " · total " + data.total, true);
+    await refresh();
+  } catch (e) { msg("importMsg", e.message); }
+};
+
+$("filter").addEventListener("input", renderRows);
+$("token").value = token();
+refresh().catch((e) => msg("tokenMsg", e.message));
+</script>
+</body>
+</html>

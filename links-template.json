@@ -1,0 +1,18 @@
+{
+  "books": [
+    { "title": "Tusaale — Buug Dhiirigalin", "link": "https://t.me/somalibooks/0001", "category": "dhiirigalin", "type": "pdf", "source": "somalibooks" },
+    { "title": "Tusaale — Buug Jacayl", "link": "https://t.me/somalibooks/0002", "category": "jeceyl", "type": "pdf", "source": "somalibooks" },
+    { "title": "Tusaale — Qiso", "link": "https://t.me/somalibooks/0003", "category": "qiso", "type": "audio", "source": "audiosomalilibrary" },
+    { "title": "Tusaale — Taariikh", "link": "https://t.me/somalibooks/0004", "category": "taariikh", "type": "pdf", "source": "somalibooks" },
+    { "title": "Tusaale — Dhaqan", "link": "https://t.me/somalibooks/0005", "category": "dhaqan", "type": "pdf", "source": "somalibooks" },
+    { "title": "Tusaale — Luuqad", "link": "https://t.me/somalibooks/0006", "category": "luuqad", "type": "pdf", "source": "somalibooks" },
+    { "title": "Tusaale — Suugaan", "link": "https://t.me/somalibooks/0007", "category": "suugaan", "type": "pdf", "source": "somalibooks" },
+    { "title": "Tusaale — Diin", "link": "https://t.me/somalibooks/0008", "category": "diin", "type": "pdf", "source": "somalibooks" },
+    { "title": "Tusaale — AfCarabi", "link": "https://t.me/somalibooks/0009", "category": "afcarabi", "type": "pdf", "source": "somalibooks" },
+    { "title": "Tusaale — Ganacsi", "link": "https://t.me/somalibooks/0010", "category": "ganacsi", "type": "pdf", "source": "somalibooks" },
+    { "title": "Tusaale — Caafimaad", "link": "https://t.me/somalibooks/0011", "category": "caafimaad", "type": "pdf", "source": "somalibooks" },
+    { "title": "Tusaale — Akhris", "link": "https://t.me/somalibooks/0012", "category": "akhris", "type": "pdf", "source": "somalibooks" },
+    { "title": "Tusaale — Top 20", "link": "https://t.me/somalibooks/0013", "category": "top", "type": "pdf", "source": "somalibooks" },
+    { "title": "Tusaale — Garaadso", "link": "https://t.me/somalibooks/0014", "category": "garaadso", "type": "video", "source": "youtube" }
+  ]
+}

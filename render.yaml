@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: baadhis-buug
+    runtime: docker
+    plan: free
+    envVars:
+      - key: ADMIN_TOKEN
+        generateValue: true

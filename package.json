@@ -1,0 +1,20 @@
+{
+  "name": "somali-audio-library",
+  "version": "2.0.0",
+  "description": "Dhegeysiga Buugaagta - Somali Audio Library & Telegram Bot",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "bot": "node telegram-bot.js",
+    "dev": "node server.js & node telegram-bot.js"
+  },
+  "keywords": ["somali", "audio", "library", "telegram", "bot", "books"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "telegraf": "^4.14.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "body-parser": "^1.20.2"
+  }
+}
